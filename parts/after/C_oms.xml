@@ -23,7 +23,7 @@
       <attribute name="seat">S3</attribute>
       <attribute name="age">adult</attribute>
       <attribute name="can_review">false</attribute>
-      <attribute name="belt">unknown</attribute>
+      <attribute name="belt">not_fastened</attribute>
     </box>
   </image>
   <image id="2" name="d22_wb13.jpg" width="960" height="640">

@@ -25,9 +25,11 @@ trong task CVAT `class-b-Crab-C-OMS` (id 67, job #58). Không gán pose — vai 
 ## Đóng góp và kiểm chéo
 
 **Đóng góp chính:** làm trọn phần OMS của 10 ảnh `wb11`–`wb20` — 24 box sau lượt after,
-không có skeleton. Sửa được toàn bộ lỗi prelabel có trong phần của mình: 1 lỗi seat layout
-(`S1` không tồn tại trên camera Zoe hàng sau), 5 lỗi box trùng vị trí (bao gồm 3 ca person bị
-gán thêm nhãn `item` với bbox y hệt nhau), và 4 cờ `can_review` còn thiếu trên box trẻ.
+không có skeleton. Các lỗi đã sửa gồm: lỗi seat layout (`S1` không tồn tại trên camera Zoe
+hàng sau), box trùng vị trí, 3 đồ vật bị gán nhầm thành `person` (`age=adult`, `belt=fastened`)
+ở `wb12` S5 (thùng carton), `wb16` S3 và `wb19` S3 (ba lô), cùng 4 cờ `can_review` còn thiếu
+trên box trẻ. Ba đồ vật đã được đổi đúng thành `item`; person S3 ở `wb12` được bổ sung
+`belt=not_fastened`, person S5 ở `wb19` được bổ sung `belt=not_fastened`.
 
 **Kiểm chéo:** đối chiếu lại từng ảnh với `docs/GUIDELINE.md` (seat theo chỗ hông đặt,
 `belt=fastened` chỉ khi thấy dây chéo vai–hông, `child_seat` trống vẫn phải gán,
@@ -35,9 +37,10 @@ gán thêm nhãn `item` với bbox y hệt nhau), và 4 cờ `can_review` còn t
 trẻ ở `wb17`, `wb18`, `wb20` — theo guideline hai box cùng seat là bình thường nên giữ cả hai,
 không xoá box nào.
 
-**Một ca mình đã giải quyết:** `d22_wb19.jpg` — prelabel có 2 box `person` S5 trùng nhau và
-một box `item` có bbox y hệt box `person` S3. Đã xoá box `person` thừa và box `item` trùng,
-chỉ giữ lại 1 person S5 và 1 item S3 đúng nhãn, `belt=not_fastened` vì không thấy dây.
+**Một ca mình đã giải quyết:** `d22_wb19.jpg` — prelabel gán nhầm ba lô S3 thành
+`person` (`age=adult`, `belt=fastened`), còn person S5 thiếu belt. Đã đổi ba lô thành
+`item` S3 và điền `belt=not_fastened` cho person S5. Nhãn cuối là person S5 + item S3;
+thuộc tính belt chỉ áp dụng cho person, không áp dụng cho item.
 
 **Một ca lượt after đã giải quyết:** `d22_wb20.jpg` — hai box `child_seat` có tọa độ trùng
 nguyên với box ở ảnh khác (S3 giống hệt `wb18`, S5 giống hệt `wb16`/`wb17`), tức là toạ độ

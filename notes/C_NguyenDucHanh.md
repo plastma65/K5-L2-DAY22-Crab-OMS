@@ -23,14 +23,14 @@ Không gán pose (vai C không được giao pose). Task CVAT: `class-b-Crab-C-O
 | Ảnh | Nội dung | Ghi chú |
 |---|---|---|
 | `d22_wb11.jpg` | 2 person: S3 (adult), S5 (adult) | Xoá box prelabel `seat=S1` — camera không thấy S1 |
-| `d22_wb12.jpg` | 1 person S3 + 1 item S5 | Xoá 2 box person trùng vị trí |
+| `d22_wb12.jpg` | person S3 + item S5 | Prelabel gán thùng carton S5 thành person (adult, fastened) → đổi thành item S5; person S3 thiếu belt → điền `belt=not_fastened` |
 | `d22_wb13.jpg` | child_seat S3 + **person S3 (child)** + item S5 | Lượt after: thêm person trẻ S3 theo review |
 | `d22_wb14.jpg` | 1 person S3 | Xoá 2 box person trùng (prelabel có 3 box cùng S3) |
 | `d22_wb15.jpg` | person S3 (adult) + person S5 (child) + child_seat S5 | Xoá 2 box person trùng; bật `can_review` cho box trẻ |
-| `d22_wb16.jpg` | person S3 (fastened) + child_seat S5 | Xoá box `item` trùng bbox với person S3 |
+| `d22_wb16.jpg` | item S3 + child_seat S5 (trống) | Prelabel gán ba lô S3 thành person (adult, fastened) → đổi thành item S3 |
 | `d22_wb17.jpg` | person S3 (child) + child_seat S3 + child_seat S5 | Bật `can_review` cho box trẻ |
 | `d22_wb18.jpg` | person S3 (child) + child_seat S3 + child_seat S5 | Bật `can_review` cho box trẻ |
-| `d22_wb19.jpg` | person S5 + item S3 | Xoá 1 box person trùng; xoá box `item` trùng bbox với person S3 |
+| `d22_wb19.jpg` | person S5 + item S3 | Prelabel gán ba lô S3 thành person (adult, fastened) → đổi thành item S3; person S5 thiếu belt → điền `belt=not_fastened` |
 | `d22_wb20.jpg` | person S5 (child) + child_seat S3 + child_seat S5 | Bật `can_review` cho box trẻ |
 
 ## Lỗi prelabel đã sửa
@@ -38,11 +38,11 @@ Không gán pose (vai C không được giao pose). Task CVAT: `class-b-Crab-C-O
 | Ảnh | Lỗi prelabel | Cách sửa |
 |---|---|---|
 | `d22_wb11.jpg` | person `seat=S1` (không tồn tại trên camera này) | Xoá box, vẽ lại S3 |
-| `d22_wb12.jpg` | 2 person S3 trùng bbox; 1 person S5 bị gán thêm `item` cùng bbox | Xoá box thừa, giữ đúng nhãn |
+| `d22_wb12.jpg` | Thùng carton S5 bị gán thành person (`age=adult`, `belt=fastened`); person S3 thiếu belt | Đổi đồ vật thành `item` S5; điền `belt=not_fastened` cho person S3 |
 | `d22_wb14.jpg` | 3 person S3 gần trùng nhau | Xoá 2 box thừa |
 | `d22_wb15.jpg` | 2 person S3 trùng; 2 person S5 trùng | Xoá box thừa |
-| `d22_wb16.jpg` | person S3 có thêm `item` cùng bbox | Xoá box `item` trùng |
-| `d22_wb19.jpg` | 2 person S5 trùng; person S3 có thêm `item` cùng bbox | Xoá box thừa |
+| `d22_wb16.jpg` | Ba lô S3 bị gán thành person (`age=adult`, `belt=fastened`) | Đổi đồ vật thành `item` S3; giữ `child_seat` S5 (trống) |
+| `d22_wb19.jpg` | Ba lô S3 bị gán thành person (`age=adult`, `belt=fastened`); person S5 thiếu belt | Đổi đồ vật thành `item` S3; điền `belt=not_fastened` cho person S5 |
 
 ## Ca khó / chỗ chưa chắc
 
