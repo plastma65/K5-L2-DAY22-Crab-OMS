@@ -3,8 +3,8 @@
 ## Thông tin nhóm
 
 - Tên nhóm: Crab
-- Level và ca: L2, ca (chờ điền: sáng `class-a` / chiều `class-b`)
-- Mã gói đề: (chờ điền sau khi nhận gói từ Coach)
+- Level và ca: L2, ca chiều (`class-b`)
+- Mã gói đề: `class-b-student.zip` (ảnh `d22_wb01`–`d22_wb20`)
 - URL fork: https://github.com/plastma65/K5-L2-DAY22-Crab-OMS
 
 ## Thành viên
