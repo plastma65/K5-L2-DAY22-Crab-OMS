@@ -9,7 +9,7 @@
 - Đảo nhãn trái/phải theo phía ảnh cho các cặp keypoint `2↔3`, `4↔5`, `6↔7`, …, `16↔17` ở wb08 S3/S5, wb09 S5 và wb20 S5.
 - Đánh dấu keypoint ngoài khung bằng `outside`; sau khi đổi cặp, wb08 S5 keypoint 17 và wb09 S5 keypoint 14 nằm ngoài khung.
 - Chỉnh box người wb08 S3 ôm phần nhìn thấy.
-- Giữ wb13 skeleton S3 để chờ Coach chốt có trẻ ở S3 hay không.
+- Đã xóa skeleton S3 ở wb13 khỏi lượt after theo xác nhận của Coach.
 - Đã đổi `belt` của trẻ wb08 S3 từ `not_fastened` sang `unknown` và lưu trên CVAT task OMS #1; giá trị này đã được cập nhật trong `parts/after/B_oms.xml`.
 
 ## Ghi chú
