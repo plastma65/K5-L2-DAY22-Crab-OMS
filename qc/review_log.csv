@@ -1,23 +1,28 @@
 image,issue,status,reason,reviewer
-d22_wb08.jpg,E_POSE_GEOM: pose S5 điểm 16 (cổ chân) y=651 ngoài khung 640 (B),open,Chờ xem ảnh: ra ngoài khung thì đặt outside; còn trong ảnh thì kéo vào y<=640,Trần Tuấn Anh
-d22_wb09.jpg,E_POSE_GEOM: pose S5 điểm 15 (gối) y=643 ngoài khung 640 (B),open,Chờ xem ảnh: ra ngoài khung thì đặt outside; còn trong ảnh thì kéo vào y<=640,Trần Tuấn Anh
-d22_wb08.jpg,Pose S5 và S3 (B) đánh ID trái/phải theo người thay vì theo ảnh: vai 6 x=576 < vai 7 x=726,open,So với lượt độc lập D: lệch trung vị 92/59 px; đổi cặp 2-3..16-17 còn 9/5 px. Guideline: ID chẵn = phải ảnh. B đổi nhãn các cặp,Trần Tuấn Anh
-d22_wb09.jpg,Pose S5 (B) đánh ID trái/phải ngược quy ước: vai 6 x=619 < vai 7 x=808,open,Cùng lỗi với wb08; guideline ID chẵn = phải ảnh. B đổi nhãn các cặp,Trần Tuấn Anh
-d22_wb20.jpg,Pose S5 (B) đánh ID trái/phải ngược quy ước: vai 6 x=640 < vai 7 x=720,open,So với D: lệch trung vị 76 px; đổi cặp còn 5 px. B đổi nhãn các cặp,Trần Tuấn Anh
-d22_wb13.jpg,OMS: bản chính (C) không có person; D gán person child S3 [169;382;339;606] trong child_seat S3,open,Chờ xem ảnh (tăng sáng). Có trẻ mà thiếu box là Rework theo rubric; nếu có thì C thêm person child S3 + can_review,Trần Tuấn Anh
-d22_wb13.jpg,Pose: B vẽ skeleton S3 nhưng bản chính không có box person S3; D cho rằng không đủ scope (không thấy mốc đầu),open,Chờ xem ảnh: skeleton cần box person cùng seat (verify-submission); kiểm mốc đầu ID 1-5 có visible/occluded thật không,Trần Tuấn Anh
-d22_wb08.jpg,OMS person S3: IoU bản chính (B) và D chỉ 0.76 (cạnh ngắn 185 px cần >=0.85); belt not_fastened (B) / unknown (D),open,Chờ xem ảnh: chọn box ôm sát phần nhìn thấy; belt theo quy ước nhóm,Trần Tuấn Anh
-d22_wb15.jpg,OMS person child S5: belt not_fastened (C) / unknown (D),open,Chờ chốt quy ước belt cho trẻ trên ghế trẻ (đề xuất unknown khi không thấy dây chéo vai-hông),Trần Tuấn Anh
-d22_wb17.jpg,OMS person child S3: belt not_fastened (C) / unknown (D),open,Chờ chốt quy ước belt cho trẻ trên ghế trẻ (đề xuất unknown khi không thấy dây chéo vai-hông),Trần Tuấn Anh
-d22_wb11.jpg,OMS person S3 và S5: occluded=1 (C) / 0 (D),open,Chờ xem ảnh: chỉ bật occluded khi có vật che phần người,Trần Tuấn Anh
-d22_wb15.jpg,OMS person S3: occluded=1 (C) / 0 (D),open,Chờ xem ảnh: người bị cắt bởi mép ảnh là ngoài khung chứ không phải bị che,Trần Tuấn Anh
-d22_wb17.jpg,OMS child_seat S3: occluded=1 (C) / 0 (D),open,Chờ xem ảnh: kiểm có người hoặc vật che ghế,Trần Tuấn Anh
-d22_wb20.jpg,OMS 2 child_seat (C) giữ nguyên tọa độ chép từ ảnh khác trong prelabel (69;329;387;639 và 551;210;824;633),open,Chờ xem ảnh: box phải ôm ghế trong chính wb20,Trần Tuấn Anh
-d22_wb04.jpg,R_PENDING: person child S3 can_review=true (A),open,Chờ xem ảnh xác nhận trẻ trên child_seat S3; đúng guideline thì confirmed,Trần Tuấn Anh
-d22_wb05.jpg,R_PENDING: person child S3 can_review=true (A),open,Chờ xem ảnh xác nhận em bé trong ghế sơ sinh S3,Trần Tuấn Anh
-d22_wb08.jpg,R_PENDING: person child can_review=true (B),open,Chờ xem ảnh xác nhận tuổi,Trần Tuấn Anh
-d22_wb15.jpg,R_PENDING: person child S5 can_review=true (C),open,Chờ xem ảnh xác nhận tuổi,Trần Tuấn Anh
-d22_wb17.jpg,R_PENDING: person child S3 can_review=true (C),open,Chờ xem ảnh xác nhận tuổi,Trần Tuấn Anh
-d22_wb18.jpg,R_PENDING: person child S3 can_review=true (C),open,Chờ xem ảnh xác nhận tuổi,Trần Tuấn Anh
-d22_wb20.jpg,R_PENDING: person child S5 can_review=true (C),open,Chờ xem ảnh xác nhận tuổi,Trần Tuấn Anh
-d22_wb01.jpg,Pose: không có skeleton cho person S3 (A ghi UNCERTAIN_SCOPE: chỉ thấy 2 vai + 1 cổ tay),open,Chờ xem ảnh: không có mốc đầu thì ngoài scope (ignored); có mốc đầu mà <6 visible thì ghi bằng chứng trong báo cáo,Trần Tuấn Anh
+d22_wb08.jpg,E_POSE_GEOM: pose S5 điểm 16 (cổ chân) y=651 ngoài khung 640 (B),fixed,After: điểm ra ngoài khung đặt outside; check after 0 E_POSE_GEOM,Trần Tuấn Anh
+d22_wb09.jpg,E_POSE_GEOM: pose S5 điểm 15 (gối) y=643 ngoài khung 640 (B),fixed,After: điểm ra ngoài khung đặt outside; check after 0 E_POSE_GEOM,Trần Tuấn Anh
+d22_wb08.jpg,Pose S5 và S3 (B) đánh ID trái/phải theo người thay vì theo ảnh: vai 6 x=576 < vai 7 x=726,fixed,So với lượt độc lập D: lệch trung vị 92/59 px; đổi cặp 2-3..16-17 còn 9/5 px. After: ID chẵn ở phải ảnh; không còn điểm lệch D quá 20 px,Trần Tuấn Anh
+d22_wb09.jpg,Pose S5 (B) đánh ID trái/phải ngược quy ước: vai 6 x=619 < vai 7 x=808,fixed,After: vai 6 x=808 > vai 7 x=619 (ID chẵn = phải ảnh),Trần Tuấn Anh
+d22_wb20.jpg,Pose S5 (B) đánh ID trái/phải ngược quy ước: vai 6 x=640 < vai 7 x=720,fixed,So với D: lệch trung vị 76 px; đổi cặp còn 5 px. After: vai 6 x=720 > vai 7 x=640,Trần Tuấn Anh
+d22_wb13.jpg,OMS: bản chính (C) không có person; D gán person child S3 [169;382;339;606] trong child_seat S3,fixed,Đã xem ảnh: thấy chân em bé (tất trắng) trong ghế trẻ quay lưng S3. After: C thêm person child S3 can_review=true belt=unknown; IoU với D 0.98,Trần Tuấn Anh
+d22_wb13.jpg,Pose: B vẽ skeleton S3 nhưng không thấy đầu; mũi (ID 1) đặt visible ở vùng chân (291;467),fixed,Đã xem ảnh: chỉ thấy chân; không có mốc đầu ID 1-5 nên ngoài scope pose (guideline; D cùng kết luận). After: B đã xoá skeleton (commit 3e4b90a); giữ box OMS,Trần Tuấn Anh
+d22_wb08.jpg,OMS person S3: IoU bản chính (B) và D chỉ 0.76 (cạnh ngắn 185 px cần >=0.85); belt not_fastened (B) / unknown (D),fixed,After: B chỉnh box ôm phần nhìn thấy (IoU với D 1.00); trẻ trên ghế trẻ không thấy dây chéo nên belt=unknown,Trần Tuấn Anh
+d22_wb15.jpg,OMS person child S5: belt not_fastened (C) / unknown (D),fixed,Quy ước nhóm: trẻ trên ghế trẻ không thấy dây chéo vai-hông thì belt=unknown. After khớp D,Trần Tuấn Anh
+d22_wb17.jpg,OMS person child S3: belt not_fastened (C) / unknown (D),fixed,Quy ước nhóm như wb15. After khớp D,Trần Tuấn Anh
+d22_wb11.jpg,OMS person S3 và S5: occluded=1 (C) / 0 (D),fixed,Không có vật che người; after occluded=0 khớp D,Trần Tuấn Anh
+d22_wb15.jpg,OMS person S3: occluded=1 (C) / 0 (D),fixed,Người bị cắt ở mép trái ảnh là ngoài khung chứ không phải bị che; after occluded=0,Trần Tuấn Anh
+d22_wb17.jpg,OMS child_seat S3: occluded=1 (C) / 0 (D),fixed,After occluded=0 khớp D,Trần Tuấn Anh
+d22_wb13.jpg,OMS child_seat S3 và person child S3: occluded=0 (C) / 1 (D),ignored,Đã xem ảnh: thân trẻ bị ghế trẻ quay lưng che gần hết nên occluded=1 hợp lý hơn; occluded không thuộc thuộc tính chấm (label/seat/age/belt) nên giữ bản after và ghi nhận bất đồng (QC mục 7),Trần Tuấn Anh
+d22_wb20.jpg,OMS 2 child_seat (C) giữ nguyên tọa độ chép từ ảnh khác trong prelabel (69;329;387;639 và 551;210;824;633),ignored,C đã kiểm trực tiếp trên wb20: hai box ôm đúng ghế S3 và S5 nên giữ nguyên (notes C),Trần Tuấn Anh
+d22_wb12.jpg,Prelabel gán person S5 cho thùng carton (C),fixed,Đã xem ảnh: S5 là thùng carton; after là item S5,Trần Tuấn Anh
+d22_wb16.jpg,Prelabel gán person S3 belt=fastened cho ba lô (C),fixed,Đã xem ảnh: S3 là ba lô đỏ; after là item S3; child_seat S5 trống vẫn giữ box,Trần Tuấn Anh
+d22_wb19.jpg,Prelabel gán person S3 belt=fastened cho ba lô (C),fixed,Đã xem ảnh: S3 là ba lô; after là item S3,Trần Tuấn Anh
+d22_wb04.jpg,R_PENDING: person child S3 can_review=true (A),confirmed,Trẻ ngồi trên child_seat S3 nên bật can_review theo guideline,Trần Tuấn Anh
+d22_wb05.jpg,R_PENDING: person child S3 can_review=true (A),confirmed,Em bé trong ghế sơ sinh S3 nên bật can_review theo guideline,Trần Tuấn Anh
+d22_wb08.jpg,R_PENDING: person child S3 can_review=true (B),confirmed,Trẻ ngồi trên child_seat S3; D cùng gán child,Trần Tuấn Anh
+d22_wb13.jpg,R_PENDING: person child S3 can_review=true (C),confirmed,Em bé trong ghế trẻ quay lưng S3; D cùng gán child,Trần Tuấn Anh
+d22_wb15.jpg,R_PENDING: person child S5 can_review=true (C),confirmed,Trẻ trên child_seat S5; D cùng gán child,Trần Tuấn Anh
+d22_wb17.jpg,R_PENDING: person child S3 can_review=true (C),confirmed,Trẻ trên child_seat S3; D cùng gán child,Trần Tuấn Anh
+d22_wb18.jpg,R_PENDING: person child S3 can_review=true (C),confirmed,Đã xem ảnh: em bé áo hồng trong ghế sơ sinh S3,Trần Tuấn Anh
+d22_wb20.jpg,R_PENDING: person child S5 can_review=true (C),confirmed,Đã xem ảnh: bé trai ngồi ghế nâng S5; ghế sơ sinh S3 trống vẫn có box,Trần Tuấn Anh
+d22_wb01.jpg,Pose: không có skeleton cho person S3 (A ghi UNCERTAIN_SCOPE: chỉ thấy 2 vai + 1 cổ tay),ignored,Đã xem ảnh: rất tối; đầu chỉ thấy lờ mờ và dưới 6 điểm visible nên UNCERTAIN_SCOPE; A quyết định không vẽ skeleton; giữ box OMS; ghi trong báo cáo nhóm,Trần Tuấn Anh
