@@ -27,3 +27,4 @@
 
 | Ảnh | Seat | Lỗi (từ review_log) | Đã sửa |
 |---|---|---|---|
+| wb04 | S3 | Belt của trẻ: không thấy dây chéo vai–hông, theo quy ước nhóm phải là `unknown` (before để `not_fastened`) — review của E | Đổi `belt=unknown` trên CVAT task OMS, export lại `parts/after/A_oms.xml`; pose không đổi. Checker after: 0 ERROR, 2 REVIEW (`R_PENDING` can_review wb04, wb05) |
